@@ -1,0 +1,1973 @@
+{
+  "description": "4-column sprite sheets per unit. Each row is one action in the listed order. Cell 96x96 px, feet anchored at y=88 inside each cell.",
+  "cellWidth": 96,
+  "cellHeight": 96,
+  "columns": 4,
+  "footAnchorY": 88,
+  "sheets": {
+    "e000": {
+      "image": "e000.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "e000"
+      ]
+    },
+    "e001": {
+      "image": "e001.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "e001"
+      ]
+    },
+    "e002": {
+      "image": "e002.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "e002"
+      ]
+    },
+    "e003": {
+      "image": "e003.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "e003"
+      ]
+    },
+    "e004": {
+      "image": "e004.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "e004"
+      ]
+    },
+    "e005": {
+      "image": "e005.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "e005"
+      ]
+    },
+    "e007": {
+      "image": "e007.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "e007"
+      ]
+    },
+    "e00A": {
+      "image": "e00A.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "e00A"
+      ]
+    },
+    "e00B": {
+      "image": "e00B.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "e00B"
+      ]
+    },
+    "e00I": {
+      "image": "e00I.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "e00I"
+      ]
+    },
+    "e00J": {
+      "image": "e00J.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "e00J"
+      ]
+    },
+    "h002": {
+      "image": "h002.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "h002"
+      ]
+    },
+    "h00U": {
+      "image": "h00U.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "h00U"
+      ]
+    },
+    "h00W": {
+      "image": "h00W.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "h00W"
+      ]
+    },
+    "h00Y": {
+      "image": "h00Y.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "h00Y"
+      ]
+    },
+    "h013": {
+      "image": "h013.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "h013"
+      ]
+    },
+    "h016": {
+      "image": "h016.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "h016"
+      ]
+    },
+    "h01H": {
+      "image": "h01H.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "h01H"
+      ]
+    },
+    "h01U": {
+      "image": "h01U.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "h01U"
+      ]
+    },
+    "h01V": {
+      "image": "h01V.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "h01V"
+      ]
+    },
+    "h027": {
+      "image": "h027.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "h027"
+      ]
+    },
+    "h02A": {
+      "image": "h02A.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "h02A"
+      ]
+    },
+    "h02M": {
+      "image": "h02M.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "h02M"
+      ]
+    },
+    "h03A": {
+      "image": "h03A.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "h03A"
+      ]
+    },
+    "h03B": {
+      "image": "h03B.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "h03B"
+      ]
+    },
+    "h03C": {
+      "image": "h03C.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "h03C"
+      ]
+    },
+    "h04I": {
+      "image": "h04I.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "h04I"
+      ]
+    },
+    "h05C": {
+      "image": "h05C.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "h05C"
+      ]
+    },
+    "h05H": {
+      "image": "h05H.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "h05H"
+      ]
+    },
+    "h06Q": {
+      "image": "h06Q.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "h06Q"
+      ]
+    },
+    "h06R": {
+      "image": "h06R.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "h06R"
+      ]
+    },
+    "h06S": {
+      "image": "h06S.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "h06S"
+      ]
+    },
+    "h06T": {
+      "image": "h06T.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "h06T"
+      ]
+    },
+    "h06U": {
+      "image": "h06U.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "h06U"
+      ]
+    },
+    "h07B": {
+      "image": "h07B.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "h07B"
+      ]
+    },
+    "h099": {
+      "image": "h099.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "h099"
+      ]
+    },
+    "h0A2": {
+      "image": "h0A2.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "h0A2"
+      ]
+    },
+    "hfoo": {
+      "image": "hfoo.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "hfoo"
+      ]
+    },
+    "hmtm": {
+      "image": "hmtm.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "hmtm"
+      ]
+    },
+    "hrif": {
+      "image": "hrif.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "hrif"
+      ]
+    },
+    "n000": {
+      "image": "n000.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n000"
+      ]
+    },
+    "n001": {
+      "image": "n001.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n001"
+      ]
+    },
+    "n002": {
+      "image": "n002.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n002"
+      ]
+    },
+    "n003": {
+      "image": "n003.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n003"
+      ]
+    },
+    "n004": {
+      "image": "n004.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n004"
+      ]
+    },
+    "n005": {
+      "image": "n005.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n005"
+      ]
+    },
+    "n006": {
+      "image": "n006.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n006"
+      ]
+    },
+    "n007": {
+      "image": "n007.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n007"
+      ]
+    },
+    "n008": {
+      "image": "n008.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n008"
+      ]
+    },
+    "n009": {
+      "image": "n009.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n009"
+      ]
+    },
+    "n00A": {
+      "image": "n00A.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00A"
+      ]
+    },
+    "n00B": {
+      "image": "n00B.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00B"
+      ]
+    },
+    "n00D": {
+      "image": "n00D.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00D",
+        "n01L"
+      ]
+    },
+    "n00E": {
+      "image": "n00E.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00E"
+      ]
+    },
+    "n00H": {
+      "image": "n00H.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n00H"
+      ]
+    },
+    "n00I": {
+      "image": "n00I.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00I"
+      ]
+    },
+    "n00K": {
+      "image": "n00K.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00K"
+      ]
+    },
+    "n00S": {
+      "image": "n00S.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n00S"
+      ]
+    },
+    "n00V": {
+      "image": "n00V.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00V"
+      ]
+    },
+    "n00W": {
+      "image": "n00W.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n00W"
+      ]
+    },
+    "n00X": {
+      "image": "n00X.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00X"
+      ]
+    },
+    "n00Y": {
+      "image": "n00Y.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00Y"
+      ]
+    },
+    "n00Z": {
+      "image": "n00Z.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00Z"
+      ]
+    },
+    "n010": {
+      "image": "n010.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n010"
+      ]
+    },
+    "n011": {
+      "image": "n011.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n011"
+      ]
+    },
+    "n012": {
+      "image": "n012.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n012"
+      ]
+    },
+    "n013": {
+      "image": "n013.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n013"
+      ]
+    },
+    "n014": {
+      "image": "n014.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n014"
+      ]
+    },
+    "n015": {
+      "image": "n015.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n015"
+      ]
+    },
+    "n016": {
+      "image": "n016.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n016"
+      ]
+    },
+    "n017": {
+      "image": "n017.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n017"
+      ]
+    },
+    "n018": {
+      "image": "n018.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n018"
+      ]
+    },
+    "n019": {
+      "image": "n019.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n019"
+      ]
+    },
+    "n01A": {
+      "image": "n01A.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01A"
+      ]
+    },
+    "n01B": {
+      "image": "n01B.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n01B"
+      ]
+    },
+    "n01C": {
+      "image": "n01C.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n01C"
+      ]
+    },
+    "n01D": {
+      "image": "n01D.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n01D"
+      ]
+    },
+    "n01E": {
+      "image": "n01E.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n01E"
+      ]
+    },
+    "n01F": {
+      "image": "n01F.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n01F"
+      ]
+    },
+    "n01G": {
+      "image": "n01G.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n01G"
+      ]
+    },
+    "n01H": {
+      "image": "n01H.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01H"
+      ]
+    },
+    "n01I": {
+      "image": "n01I.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01I"
+      ]
+    },
+    "n01K": {
+      "image": "n01K.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01K"
+      ]
+    },
+    "n01O": {
+      "image": "n01O.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01O"
+      ]
+    },
+    "n01P": {
+      "image": "n01P.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n01P",
+        "n01Q",
+        "n01R"
+      ]
+    },
+    "n01S": {
+      "image": "n01S.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01S"
+      ]
+    },
+    "n01T": {
+      "image": "n01T.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01T"
+      ]
+    },
+    "n01V": {
+      "image": "n01V.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n01V"
+      ]
+    },
+    "n01X": {
+      "image": "n01X.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01X"
+      ]
+    },
+    "n01Y": {
+      "image": "n01Y.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01Y"
+      ]
+    },
+    "n01Z": {
+      "image": "n01Z.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n01Z"
+      ]
+    },
+    "n020": {
+      "image": "n020.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n020"
+      ]
+    },
+    "n022": {
+      "image": "n022.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n022"
+      ]
+    },
+    "n023": {
+      "image": "n023.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n023"
+      ]
+    },
+    "n024": {
+      "image": "n024.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n024"
+      ]
+    },
+    "n027": {
+      "image": "n027.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n027"
+      ]
+    },
+    "n028": {
+      "image": "n028.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n028"
+      ]
+    },
+    "n029": {
+      "image": "n029.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n029"
+      ]
+    },
+    "n02A": {
+      "image": "n02A.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n02A"
+      ]
+    },
+    "n02B": {
+      "image": "n02B.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n02B"
+      ]
+    },
+    "n02C": {
+      "image": "n02C.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n02C"
+      ]
+    },
+    "n02D": {
+      "image": "n02D.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n02D"
+      ]
+    },
+    "n02E": {
+      "image": "n02E.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n02E"
+      ]
+    },
+    "n02F": {
+      "image": "n02F.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00M",
+        "n00N",
+        "n00O",
+        "n00P",
+        "n00Q",
+        "n00R",
+        "n02F"
+      ]
+    },
+    "n02G": {
+      "image": "n02G.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n02G"
+      ]
+    },
+    "n02H": {
+      "image": "n02H.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n02H"
+      ]
+    },
+    "n02J": {
+      "image": "n02J.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n02J"
+      ]
+    },
+    "n02L": {
+      "image": "n02L.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n02L"
+      ]
+    },
+    "n02M": {
+      "image": "n02M.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n02M"
+      ]
+    },
+    "n02U": {
+      "image": "n02U.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n02U"
+      ]
+    },
+    "n02V": {
+      "image": "n02V.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n02V"
+      ]
+    },
+    "n02W": {
+      "image": "n02W.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "n02W"
+      ]
+    },
+    "n02X": {
+      "image": "n02X.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n02X"
+      ]
+    },
+    "n02Y": {
+      "image": "n02Y.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "n02Y"
+      ]
+    },
+    "o001": {
+      "image": "o001.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "o001"
+      ]
+    },
+    "o002": {
+      "image": "o002.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "o002"
+      ]
+    },
+    "o003": {
+      "image": "o003.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "o003"
+      ]
+    },
+    "o004": {
+      "image": "o004.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "o004"
+      ]
+    },
+    "o005": {
+      "image": "o005.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "o005"
+      ]
+    },
+    "o007": {
+      "image": "o007.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "o007"
+      ]
+    },
+    "o008": {
+      "image": "o008.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "o008"
+      ]
+    },
+    "o009": {
+      "image": "o009.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "o009"
+      ]
+    },
+    "o00A": {
+      "image": "o00A.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "o00A"
+      ]
+    },
+    "o00B": {
+      "image": "o00B.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "o00B"
+      ]
+    },
+    "o00C": {
+      "image": "o00C.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "o00C"
+      ]
+    },
+    "o00D": {
+      "image": "o00D.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "o00D"
+      ]
+    },
+    "o00E": {
+      "image": "o00E.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "o00E"
+      ]
+    },
+    "u000": {
+      "image": "u000.png",
+      "rows": [
+        "walk",
+        "attack"
+      ],
+      "rowCount": 2,
+      "width": 384,
+      "height": 192,
+      "manifestUnitIds": [
+        "u000"
+      ]
+    },
+    "u001": {
+      "image": "u001.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "u001"
+      ]
+    },
+    "u002": {
+      "image": "u002.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "n00C",
+        "n01M",
+        "u002",
+        "u00B"
+      ]
+    },
+    "u005": {
+      "image": "u005.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "u005"
+      ]
+    },
+    "u007": {
+      "image": "u007.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "u007"
+      ]
+    },
+    "u009": {
+      "image": "u009.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "u009"
+      ]
+    },
+    "u00A": {
+      "image": "u00A.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "u003",
+        "u00A"
+      ]
+    },
+    "u00D": {
+      "image": "u00D.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "u00D"
+      ]
+    },
+    "u00H": {
+      "image": "u00H.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "u00H"
+      ]
+    },
+    "z000": {
+      "image": "z000.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "z000"
+      ]
+    },
+    "z001": {
+      "image": "z001.png",
+      "rows": [
+        "walk",
+        "attack",
+        "cast",
+        "death"
+      ],
+      "rowCount": 4,
+      "width": 384,
+      "height": 384,
+      "manifestUnitIds": [
+        "z001"
+      ]
+    },
+    "z002": {
+      "image": "z002.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "z002"
+      ]
+    },
+    "z003": {
+      "image": "z003.png",
+      "rows": [
+        "walk",
+        "attack",
+        "death"
+      ],
+      "rowCount": 3,
+      "width": 384,
+      "height": 288,
+      "manifestUnitIds": [
+        "z003"
+      ]
+    }
+  }
+}
