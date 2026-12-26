@@ -7,9 +7,11 @@
 
 一套完整、开箱即用的 **2D 俯视角奇幻策略 / 塔防 / MOBA 兵线游戏美术资源**：包含 **140 套兵种逐帧像素动画**、**159 座建筑**、**10 张十族专属主堡**、**功能徽章与 UI 图标**、**苔绿草甸场景**，以及配套的 **1024×1024 高清立绘与主堡原稿**。
 
+> 提示：上方展示图使用固定版本 CDN 加速地址加载；若你的网络访问图片较慢，也可直接在本仓库 `previews/` 目录或 [Releases](https://github.com/wjt0321/bastion-duel-art-assets/releases/tag/v1.0.0) 页面查看原图。
+
 全部素材均为 **原创自产美术**（AI 辅助概念绘制 + 自研管线切分、去底、锚点对齐与质检），**不含任何第三方商业游戏解包或提取素材**，可直接用于个人或商业项目。
 
-![BastionDuel 像素美术开源素材包](previews/banner.png)
+![BastionDuel 像素美术开源素材包](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.0.0/previews/banner.png)
 
 ---
 
@@ -32,19 +34,19 @@
 
 十族主堡各有独立建筑造型与阵营配色：蓝白城邦人類、紫晶尖塔夜精靈、白金圣殿精靈、蒸汽机甲機械、红黑图腾獸人、冰晶王座北方、珊瑚海塔納迦、黑曜熔岩混亂、暗石骨冢不死、紫黑深渊墮落。
 
-![十族专属主堡](previews/castles_showcase.png)
+![十族专属主堡](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.0.0/previews/castles_showcase.png)
 
 ### 2. HD 高清立绘原稿
 
 `hd/portraits/` 收录全部 **140 套兵种目录对应的高清立绘**（其中 114 张为 `1024×1024` 单角色原稿，26 张基线兵种为原生 `512×512` 立绘格无损裁切），白底干净、轮廓完整，非常适合制作英雄/兵种卡牌与详情面板。
 
-![HD 高清立绘展示](previews/hd_portraits_showcase.png)
+![HD 高清立绘展示](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.0.0/previews/hd_portraits_showcase.png)
 
 ### 3. 动作帧序列（Walk / Attack / Cast / Death）
 
 每一套兵种帧都经过统一脚底锚点（`footAnchorY = 88`）对齐，同角色 4 个动作帧之间不会发生人物大小跳变或上下漂移：
 
-![兵种动作帧序列网格](previews/units_frames_grid.png)
+![兵种动作帧序列网格](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.0.0/previews/units_frames_grid.png)
 
 ### 4. 动态 GIF 预览
 
@@ -52,11 +54,11 @@
 
 | 步态循环 `walk` | 施法 / 攻击 / 死亡 `cast · attack · death` |
 | --- | --- |
-| ![walk 步态演示 GIF](previews/walk_demo.gif) | ![cast/attack/death 演示 GIF](previews/action_states_demo.gif) |
+| ![walk 步态演示 GIF](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.0.0/previews/walk_demo.gif) | ![cast/attack/death 演示 GIF](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.0.0/previews/action_states_demo.gif) |
 
 ### 5. 建筑贴图与图标
 
-![建筑与徽章图标](previews/buildings_icons_showcase.png)
+![建筑与徽章图标](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.0.0/previews/buildings_icons_showcase.png)
 
 ---
 
