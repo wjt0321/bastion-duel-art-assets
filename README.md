@@ -17,7 +17,7 @@
 
 ## 🎨 在线素材画廊
 
-不想逐个文件夹点开看图？直接打开 **[`GALLERY.md` 全素材在线画廊](https://github.com/wjt0321/bastion-duel-art-assets/blob/main/GALLERY.md)**：一页内直接展示十族主堡、全部 140 套兵种立绘与步态序列、159 座建筑和全部图标，所有配图与点开的大图均走加速 CDN（可绕开部分网络对 `raw.githubusercontent.com` 的直连限速）。
+不想逐个文件夹点开看图？直接打开 **[`GALLERY.md` 全素材在线画廊](https://github.com/wjt0321/bastion-duel-art-assets/blob/main/GALLERY.md)**：用 **12 张预先拼排好的高清画册海报**展示十族主堡、全部 140 套兵种立绘与步态序列、159 座建筑和全部图标，海报源文件位于 `gallery-sheets/`（也可直接本地打开查看）。
 
 ---
 
