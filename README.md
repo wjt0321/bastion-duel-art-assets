@@ -15,6 +15,12 @@
 
 ---
 
+## 🎨 在线素材画廊
+
+不想逐个文件夹点开看图？直接打开 **[`GALLERY.md` 全素材在线画廊](https://github.com/wjt0321/bastion-duel-art-assets/blob/main/GALLERY.md)**：一页内直接展示十族主堡、全部 140 套兵种立绘与步态序列、159 座建筑和全部图标，所有配图与点开的大图均走加速 CDN（可绕开部分网络对 `raw.githubusercontent.com` 的直连限速）。
+
+---
+
 ## ✨ 素材亮点
 
 - **全量逐帧像素动画**：兵种包含 `walk`（行走 4 帧）与 `attack`（攻击 4 帧）基础动作；大量兵种额外附带 `cast`（施法 4 帧，36 个 manifest 键挂载）与 `death`（死亡倒地 4 帧，107 个 manifest 键挂载）。
