@@ -91,7 +91,7 @@ bastion-duel-art-assets/
 │   ├── buildings/             # 159 张建筑贴图（128×128 RGBA）
 │   ├── castles/               # 10 张十族专属主堡（256×256 RGBA）
 │   ├── icons/                 # 28 枚功能建筑徽章（64×64 RGBA）
-│   ├── ui_icons/              # 31 枚菜单、十族种族与选项 UI 图标
+│   ├── ui_icons/              # 49 枚菜单、十族种族、属性微图标与道具商店图标
 │   ├── fx/                    # 61 组法术特效与弹道像素动画，共 370 张透明 RGBA 帧 PNG
 │   └── backgrounds/           # lane_meadow.png 苔绿草地与土路战场背景（1920×1080）
 ├── sprite-sheets/             # 140 张预切 4 列精灵表 + layout.json 行序配置
@@ -101,7 +101,8 @@ bastion-duel-art-assets/
 │   ├── portraits/             # 140 张高清兵种立绘（114 张 1024×1024 + 26 张原生 512×512）
 │   ├── castles/               # 8 张新增专属主堡 1024×1024 原稿
 │   ├── backgrounds/           # meadow_source_2560x1440.png（2560×1440 高清场景原稿）
-│   └── building-sheets/       # 28 张建筑/徽章高清 3×3 源群图（1024×1024）
+│   ├── building-sheets/       # 28 张建筑/徽章高清 3×3 源群图（1024×1024）
+│   └── icon/                  # 专属游戏盾徽 Logo 原稿（1024² / 256² / 多分辨率 .ico）
 └── previews/                  # README 展示拼板与 GIF（不参与游戏运行，可自由用于介绍页）
 ```
 
@@ -122,7 +123,7 @@ bastion-duel-art-assets/
 | 建筑贴图 | **159** 张 | `128×128` RGBA | `frames/buildings/` |
 | 十族专属主堡 | **10** 张 | `256×256` RGBA | `frames/castles/` |
 | 功能建筑徽章 | **28** 枚 | `64×64` RGBA | `frames/icons/` |
-| UI 图标 | **31** 枚 | 透明底像素图标 | `frames/ui_icons/` |
+| UI / 属性 / 商店图标 | **49** 枚 | 透明底像素图标（含 18 枚属性与道具图标） | `frames/ui_icons/` |
 | 法术特效与弹道 | **61** 组（**370** 张逐帧 PNG） | `64²`/`96²`/`128²`/`128×64`/`160×96` RGBA 中心锚点 | `frames/fx/<key>/` |
 | 兵种高清立绘 | **140** 张（114 张 `1024²` + 26 张原生 `512²`） | RGB 白底（无透明通道） | `hd/portraits/<dir>.png` |
 | 专属主堡高清原稿 | **8** 张 `1024×1024` | RGB 白底（另 2 张基线成品见说明） | `hd/castles/` |
@@ -192,7 +193,7 @@ top  = round(footY - S * anchorRatio)
 | `units` | object | `兵种键 → 兵种条目` 字典（共 153 键） |
 | `buildings` | object | `建筑键 → 建筑条目` 字典（共 159 键） |
 | `castles` | object | `阵营英文键 → { nameZh, image }`（共 10 键：`human, nightelf, elf, mech, orc, north, naga, chaos, undead, fallen`） |
-| `uiIcons` | object | `图标键 → 图标相对路径` 字典（共 31 键） |
+| `uiIcons` | object | `图标键 → 图标相对路径` 字典（共 49 键） |
 | `fx` | object | `特效键 → { kind, anchor, frameWidth, frameHeight, frames }` 字典（共 61 键 / 370 帧） |
 
 **兵种条目示例**（真实 `hfoo` 数据，`castFrames` 仅在该兵种有施法帧时存在）：
