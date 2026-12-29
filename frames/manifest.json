@@ -4380,5 +4380,865 @@
     "race_chaos": "ui_icons/race_chaos.png",
     "race_undead": "ui_icons/race_undead.png",
     "race_fallen": "ui_icons/race_fallen.png"
+  },
+  "fx": {
+    "proj_arrow": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/proj_arrow/frame_0.png",
+        "fx/proj_arrow/frame_1.png",
+        "fx/proj_arrow/frame_2.png",
+        "fx/proj_arrow/frame_3.png",
+        "fx/proj_arrow/frame_4.png",
+        "fx/proj_arrow/frame_5.png"
+      ]
+    },
+    "proj_bullet": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/proj_bullet/frame_0.png",
+        "fx/proj_bullet/frame_1.png",
+        "fx/proj_bullet/frame_2.png",
+        "fx/proj_bullet/frame_3.png",
+        "fx/proj_bullet/frame_4.png",
+        "fx/proj_bullet/frame_5.png"
+      ]
+    },
+    "orb_fire": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/orb_fire/frame_0.png",
+        "fx/orb_fire/frame_1.png",
+        "fx/orb_fire/frame_2.png",
+        "fx/orb_fire/frame_3.png",
+        "fx/orb_fire/frame_4.png",
+        "fx/orb_fire/frame_5.png"
+      ]
+    },
+    "orb_frost": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/orb_frost/frame_0.png",
+        "fx/orb_frost/frame_1.png",
+        "fx/orb_frost/frame_2.png",
+        "fx/orb_frost/frame_3.png",
+        "fx/orb_frost/frame_4.png",
+        "fx/orb_frost/frame_5.png"
+      ]
+    },
+    "orb_shadow": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/orb_shadow/frame_0.png",
+        "fx/orb_shadow/frame_1.png",
+        "fx/orb_shadow/frame_2.png",
+        "fx/orb_shadow/frame_3.png",
+        "fx/orb_shadow/frame_4.png",
+        "fx/orb_shadow/frame_5.png"
+      ]
+    },
+    "orb_lightning": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/orb_lightning/frame_0.png",
+        "fx/orb_lightning/frame_1.png",
+        "fx/orb_lightning/frame_2.png",
+        "fx/orb_lightning/frame_3.png",
+        "fx/orb_lightning/frame_4.png",
+        "fx/orb_lightning/frame_5.png"
+      ]
+    },
+    "slash_melee": {
+      "kind": "slash",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/slash_melee/frame_0.png",
+        "fx/slash_melee/frame_1.png",
+        "fx/slash_melee/frame_2.png",
+        "fx/slash_melee/frame_3.png",
+        "fx/slash_melee/frame_4.png",
+        "fx/slash_melee/frame_5.png"
+      ]
+    },
+    "impact_pierce": {
+      "kind": "impact",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/impact_pierce/frame_0.png",
+        "fx/impact_pierce/frame_1.png",
+        "fx/impact_pierce/frame_2.png",
+        "fx/impact_pierce/frame_3.png"
+      ]
+    },
+    "impact_spark": {
+      "kind": "impact",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/impact_spark/frame_0.png",
+        "fx/impact_spark/frame_1.png",
+        "fx/impact_spark/frame_2.png",
+        "fx/impact_spark/frame_3.png"
+      ]
+    },
+    "impact_blast": {
+      "kind": "impact",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/impact_blast/frame_0.png",
+        "fx/impact_blast/frame_1.png",
+        "fx/impact_blast/frame_2.png",
+        "fx/impact_blast/frame_3.png"
+      ]
+    },
+    "impact_magic": {
+      "kind": "impact",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/impact_magic/frame_0.png",
+        "fx/impact_magic/frame_1.png",
+        "fx/impact_magic/frame_2.png",
+        "fx/impact_magic/frame_3.png"
+      ]
+    },
+    "holy_flame": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/holy_flame/frame_0.png",
+        "fx/holy_flame/frame_1.png",
+        "fx/holy_flame/frame_2.png",
+        "fx/holy_flame/frame_3.png",
+        "fx/holy_flame/frame_4.png",
+        "fx/holy_flame/frame_5.png"
+      ]
+    },
+    "heal_light": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/heal_light/frame_0.png",
+        "fx/heal_light/frame_1.png",
+        "fx/heal_light/frame_2.png",
+        "fx/heal_light/frame_3.png",
+        "fx/heal_light/frame_4.png",
+        "fx/heal_light/frame_5.png"
+      ]
+    },
+    "ice_shield": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/ice_shield/frame_0.png",
+        "fx/ice_shield/frame_1.png",
+        "fx/ice_shield/frame_2.png",
+        "fx/ice_shield/frame_3.png",
+        "fx/ice_shield/frame_4.png",
+        "fx/ice_shield/frame_5.png"
+      ]
+    },
+    "heal_wave": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/heal_wave/frame_0.png",
+        "fx/heal_wave/frame_1.png",
+        "fx/heal_wave/frame_2.png",
+        "fx/heal_wave/frame_3.png",
+        "fx/heal_wave/frame_4.png",
+        "fx/heal_wave/frame_5.png"
+      ]
+    },
+    "necro_sigil": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/necro_sigil/frame_0.png",
+        "fx/necro_sigil/frame_1.png",
+        "fx/necro_sigil/frame_2.png",
+        "fx/necro_sigil/frame_3.png",
+        "fx/necro_sigil/frame_4.png",
+        "fx/necro_sigil/frame_5.png"
+      ]
+    },
+    "frost_nova": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/frost_nova/frame_0.png",
+        "fx/frost_nova/frame_1.png",
+        "fx/frost_nova/frame_2.png",
+        "fx/frost_nova/frame_3.png",
+        "fx/frost_nova/frame_4.png",
+        "fx/frost_nova/frame_5.png",
+        "fx/frost_nova/frame_6.png",
+        "fx/frost_nova/frame_7.png"
+      ]
+    },
+    "spike_impale": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/spike_impale/frame_0.png",
+        "fx/spike_impale/frame_1.png",
+        "fx/spike_impale/frame_2.png",
+        "fx/spike_impale/frame_3.png",
+        "fx/spike_impale/frame_4.png",
+        "fx/spike_impale/frame_5.png",
+        "fx/spike_impale/frame_6.png",
+        "fx/spike_impale/frame_7.png"
+      ]
+    },
+    "proj_mortar": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/proj_mortar/frame_0.png",
+        "fx/proj_mortar/frame_1.png",
+        "fx/proj_mortar/frame_2.png",
+        "fx/proj_mortar/frame_3.png",
+        "fx/proj_mortar/frame_4.png",
+        "fx/proj_mortar/frame_5.png"
+      ]
+    },
+    "proj_cannon": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/proj_cannon/frame_0.png",
+        "fx/proj_cannon/frame_1.png",
+        "fx/proj_cannon/frame_2.png",
+        "fx/proj_cannon/frame_3.png",
+        "fx/proj_cannon/frame_4.png",
+        "fx/proj_cannon/frame_5.png"
+      ]
+    },
+    "proj_rocket": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/proj_rocket/frame_0.png",
+        "fx/proj_rocket/frame_1.png",
+        "fx/proj_rocket/frame_2.png",
+        "fx/proj_rocket/frame_3.png",
+        "fx/proj_rocket/frame_4.png",
+        "fx/proj_rocket/frame_5.png"
+      ]
+    },
+    "orb_nature": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/orb_nature/frame_0.png",
+        "fx/orb_nature/frame_1.png",
+        "fx/orb_nature/frame_2.png",
+        "fx/orb_nature/frame_3.png",
+        "fx/orb_nature/frame_4.png",
+        "fx/orb_nature/frame_5.png"
+      ]
+    },
+    "orb_arcane": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/orb_arcane/frame_0.png",
+        "fx/orb_arcane/frame_1.png",
+        "fx/orb_arcane/frame_2.png",
+        "fx/orb_arcane/frame_3.png",
+        "fx/orb_arcane/frame_4.png",
+        "fx/orb_arcane/frame_5.png"
+      ]
+    },
+    "orb_chaos": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/orb_chaos/frame_0.png",
+        "fx/orb_chaos/frame_1.png",
+        "fx/orb_chaos/frame_2.png",
+        "fx/orb_chaos/frame_3.png",
+        "fx/orb_chaos/frame_4.png",
+        "fx/orb_chaos/frame_5.png"
+      ]
+    },
+    "muzzle_flash": {
+      "kind": "muzzle",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/muzzle_flash/frame_0.png",
+        "fx/muzzle_flash/frame_1.png",
+        "fx/muzzle_flash/frame_2.png",
+        "fx/muzzle_flash/frame_3.png"
+      ]
+    },
+    "cast_spark": {
+      "kind": "muzzle",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/cast_spark/frame_0.png",
+        "fx/cast_spark/frame_1.png",
+        "fx/cast_spark/frame_2.png",
+        "fx/cast_spark/frame_3.png"
+      ]
+    },
+    "ward_heal_loop": {
+      "kind": "ward",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/ward_heal_loop/frame_0.png",
+        "fx/ward_heal_loop/frame_1.png",
+        "fx/ward_heal_loop/frame_2.png",
+        "fx/ward_heal_loop/frame_3.png",
+        "fx/ward_heal_loop/frame_4.png",
+        "fx/ward_heal_loop/frame_5.png"
+      ]
+    },
+    "ward_hex_loop": {
+      "kind": "ward",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/ward_hex_loop/frame_0.png",
+        "fx/ward_hex_loop/frame_1.png",
+        "fx/ward_hex_loop/frame_2.png",
+        "fx/ward_hex_loop/frame_3.png",
+        "fx/ward_hex_loop/frame_4.png",
+        "fx/ward_hex_loop/frame_5.png"
+      ]
+    },
+    "heal_ward_burst": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/heal_ward_burst/frame_0.png",
+        "fx/heal_ward_burst/frame_1.png",
+        "fx/heal_ward_burst/frame_2.png",
+        "fx/heal_ward_burst/frame_3.png",
+        "fx/heal_ward_burst/frame_4.png",
+        "fx/heal_ward_burst/frame_5.png"
+      ]
+    },
+    "hex_ward_burst": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/hex_ward_burst/frame_0.png",
+        "fx/hex_ward_burst/frame_1.png",
+        "fx/hex_ward_burst/frame_2.png",
+        "fx/hex_ward_burst/frame_3.png",
+        "fx/hex_ward_burst/frame_4.png",
+        "fx/hex_ward_burst/frame_5.png"
+      ]
+    },
+    "hex_vortex": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/hex_vortex/frame_0.png",
+        "fx/hex_vortex/frame_1.png",
+        "fx/hex_vortex/frame_2.png",
+        "fx/hex_vortex/frame_3.png",
+        "fx/hex_vortex/frame_4.png",
+        "fx/hex_vortex/frame_5.png"
+      ]
+    },
+    "rage_burst": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/rage_burst/frame_0.png",
+        "fx/rage_burst/frame_1.png",
+        "fx/rage_burst/frame_2.png",
+        "fx/rage_burst/frame_3.png",
+        "fx/rage_burst/frame_4.png",
+        "fx/rage_burst/frame_5.png"
+      ]
+    },
+    "warcry_ring": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/warcry_ring/frame_0.png",
+        "fx/warcry_ring/frame_1.png",
+        "fx/warcry_ring/frame_2.png",
+        "fx/warcry_ring/frame_3.png",
+        "fx/warcry_ring/frame_4.png",
+        "fx/warcry_ring/frame_5.png"
+      ]
+    },
+    "stomp_dust": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/stomp_dust/frame_0.png",
+        "fx/stomp_dust/frame_1.png",
+        "fx/stomp_dust/frame_2.png",
+        "fx/stomp_dust/frame_3.png",
+        "fx/stomp_dust/frame_4.png",
+        "fx/stomp_dust/frame_5.png"
+      ]
+    },
+    "freeze_crystal": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/freeze_crystal/frame_0.png",
+        "fx/freeze_crystal/frame_1.png",
+        "fx/freeze_crystal/frame_2.png",
+        "fx/freeze_crystal/frame_3.png",
+        "fx/freeze_crystal/frame_4.png",
+        "fx/freeze_crystal/frame_5.png"
+      ]
+    },
+    "sun_pillar": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/sun_pillar/frame_0.png",
+        "fx/sun_pillar/frame_1.png",
+        "fx/sun_pillar/frame_2.png",
+        "fx/sun_pillar/frame_3.png",
+        "fx/sun_pillar/frame_4.png",
+        "fx/sun_pillar/frame_5.png",
+        "fx/sun_pillar/frame_6.png",
+        "fx/sun_pillar/frame_7.png"
+      ]
+    },
+    "spirit_fire": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/spirit_fire/frame_0.png",
+        "fx/spirit_fire/frame_1.png",
+        "fx/spirit_fire/frame_2.png",
+        "fx/spirit_fire/frame_3.png",
+        "fx/spirit_fire/frame_4.png",
+        "fx/spirit_fire/frame_5.png"
+      ]
+    },
+    "morph_swirl": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/morph_swirl/frame_0.png",
+        "fx/morph_swirl/frame_1.png",
+        "fx/morph_swirl/frame_2.png",
+        "fx/morph_swirl/frame_3.png",
+        "fx/morph_swirl/frame_4.png",
+        "fx/morph_swirl/frame_5.png"
+      ]
+    },
+    "light_beam": {
+      "kind": "beam",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 64,
+      "frames": [
+        "fx/light_beam/frame_0.png",
+        "fx/light_beam/frame_1.png",
+        "fx/light_beam/frame_2.png",
+        "fx/light_beam/frame_3.png",
+        "fx/light_beam/frame_4.png",
+        "fx/light_beam/frame_5.png"
+      ]
+    },
+    "naga_purge": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/naga_purge/frame_0.png",
+        "fx/naga_purge/frame_1.png",
+        "fx/naga_purge/frame_2.png",
+        "fx/naga_purge/frame_3.png",
+        "fx/naga_purge/frame_4.png",
+        "fx/naga_purge/frame_5.png"
+      ]
+    },
+    "summon_sigil": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/summon_sigil/frame_0.png",
+        "fx/summon_sigil/frame_1.png",
+        "fx/summon_sigil/frame_2.png",
+        "fx/summon_sigil/frame_3.png",
+        "fx/summon_sigil/frame_4.png",
+        "fx/summon_sigil/frame_5.png"
+      ]
+    },
+    "mana_bubble": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/mana_bubble/frame_0.png",
+        "fx/mana_bubble/frame_1.png",
+        "fx/mana_bubble/frame_2.png",
+        "fx/mana_bubble/frame_3.png",
+        "fx/mana_bubble/frame_4.png",
+        "fx/mana_bubble/frame_5.png"
+      ]
+    },
+    "quake_ring": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/quake_ring/frame_0.png",
+        "fx/quake_ring/frame_1.png",
+        "fx/quake_ring/frame_2.png",
+        "fx/quake_ring/frame_3.png",
+        "fx/quake_ring/frame_4.png",
+        "fx/quake_ring/frame_5.png",
+        "fx/quake_ring/frame_6.png",
+        "fx/quake_ring/frame_7.png"
+      ]
+    },
+    "tidal_wave": {
+      "kind": "tidal_wave",
+      "anchor": "center",
+      "frameWidth": 160,
+      "frameHeight": 96,
+      "frames": [
+        "fx/tidal_wave/frame_0.png",
+        "fx/tidal_wave/frame_1.png",
+        "fx/tidal_wave/frame_2.png",
+        "fx/tidal_wave/frame_3.png",
+        "fx/tidal_wave/frame_4.png",
+        "fx/tidal_wave/frame_5.png",
+        "fx/tidal_wave/frame_6.png",
+        "fx/tidal_wave/frame_7.png"
+      ]
+    },
+    "chaos_rift_burst": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/chaos_rift_burst/frame_0.png",
+        "fx/chaos_rift_burst/frame_1.png",
+        "fx/chaos_rift_burst/frame_2.png",
+        "fx/chaos_rift_burst/frame_3.png",
+        "fx/chaos_rift_burst/frame_4.png",
+        "fx/chaos_rift_burst/frame_5.png",
+        "fx/chaos_rift_burst/frame_6.png",
+        "fx/chaos_rift_burst/frame_7.png"
+      ]
+    },
+    "chaos_sigil": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/chaos_sigil/frame_0.png",
+        "fx/chaos_sigil/frame_1.png",
+        "fx/chaos_sigil/frame_2.png",
+        "fx/chaos_sigil/frame_3.png",
+        "fx/chaos_sigil/frame_4.png",
+        "fx/chaos_sigil/frame_5.png"
+      ]
+    },
+    "chaos_roar": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/chaos_roar/frame_0.png",
+        "fx/chaos_roar/frame_1.png",
+        "fx/chaos_roar/frame_2.png",
+        "fx/chaos_roar/frame_3.png",
+        "fx/chaos_roar/frame_4.png",
+        "fx/chaos_roar/frame_5.png"
+      ]
+    },
+    "necro_blast": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/necro_blast/frame_0.png",
+        "fx/necro_blast/frame_1.png",
+        "fx/necro_blast/frame_2.png",
+        "fx/necro_blast/frame_3.png",
+        "fx/necro_blast/frame_4.png",
+        "fx/necro_blast/frame_5.png"
+      ]
+    },
+    "rot_miasma": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/rot_miasma/frame_0.png",
+        "fx/rot_miasma/frame_1.png",
+        "fx/rot_miasma/frame_2.png",
+        "fx/rot_miasma/frame_3.png",
+        "fx/rot_miasma/frame_4.png",
+        "fx/rot_miasma/frame_5.png"
+      ]
+    },
+    "incinerate_burst": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/incinerate_burst/frame_0.png",
+        "fx/incinerate_burst/frame_1.png",
+        "fx/incinerate_burst/frame_2.png",
+        "fx/incinerate_burst/frame_3.png",
+        "fx/incinerate_burst/frame_4.png",
+        "fx/incinerate_burst/frame_5.png"
+      ]
+    },
+    "proj_bolt": {
+      "kind": "projectile",
+      "anchor": "center",
+      "frameWidth": 64,
+      "frameHeight": 64,
+      "frames": [
+        "fx/proj_bolt/frame_0.png",
+        "fx/proj_bolt/frame_1.png",
+        "fx/proj_bolt/frame_2.png",
+        "fx/proj_bolt/frame_3.png",
+        "fx/proj_bolt/frame_4.png",
+        "fx/proj_bolt/frame_5.png"
+      ]
+    },
+    "aura_soft_ring": {
+      "kind": "aura",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/aura_soft_ring/frame_0.png",
+        "fx/aura_soft_ring/frame_1.png",
+        "fx/aura_soft_ring/frame_2.png",
+        "fx/aura_soft_ring/frame_3.png",
+        "fx/aura_soft_ring/frame_4.png",
+        "fx/aura_soft_ring/frame_5.png"
+      ]
+    },
+    "nuclear_blast": {
+      "kind": "nuclear",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/nuclear_blast/frame_0.png",
+        "fx/nuclear_blast/frame_1.png",
+        "fx/nuclear_blast/frame_2.png",
+        "fx/nuclear_blast/frame_3.png",
+        "fx/nuclear_blast/frame_4.png",
+        "fx/nuclear_blast/frame_5.png"
+      ]
+    },
+    "ground_net": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/ground_net/frame_0.png",
+        "fx/ground_net/frame_1.png",
+        "fx/ground_net/frame_2.png",
+        "fx/ground_net/frame_3.png",
+        "fx/ground_net/frame_4.png",
+        "fx/ground_net/frame_5.png"
+      ]
+    },
+    "sleep_mist": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/sleep_mist/frame_0.png",
+        "fx/sleep_mist/frame_1.png",
+        "fx/sleep_mist/frame_2.png",
+        "fx/sleep_mist/frame_3.png",
+        "fx/sleep_mist/frame_4.png",
+        "fx/sleep_mist/frame_5.png"
+      ]
+    },
+    "phoenix_rune": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/phoenix_rune/frame_0.png",
+        "fx/phoenix_rune/frame_1.png",
+        "fx/phoenix_rune/frame_2.png",
+        "fx/phoenix_rune/frame_3.png",
+        "fx/phoenix_rune/frame_4.png",
+        "fx/phoenix_rune/frame_5.png",
+        "fx/phoenix_rune/frame_6.png",
+        "fx/phoenix_rune/frame_7.png"
+      ]
+    },
+    "phase_ring": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 96,
+      "frameHeight": 96,
+      "frames": [
+        "fx/phase_ring/frame_0.png",
+        "fx/phase_ring/frame_1.png",
+        "fx/phase_ring/frame_2.png",
+        "fx/phase_ring/frame_3.png",
+        "fx/phase_ring/frame_4.png",
+        "fx/phase_ring/frame_5.png"
+      ]
+    },
+    "revive_pillar": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/revive_pillar/frame_0.png",
+        "fx/revive_pillar/frame_1.png",
+        "fx/revive_pillar/frame_2.png",
+        "fx/revive_pillar/frame_3.png",
+        "fx/revive_pillar/frame_4.png",
+        "fx/revive_pillar/frame_5.png",
+        "fx/revive_pillar/frame_6.png",
+        "fx/revive_pillar/frame_7.png"
+      ]
+    },
+    "sea_orb_ward": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/sea_orb_ward/frame_0.png",
+        "fx/sea_orb_ward/frame_1.png",
+        "fx/sea_orb_ward/frame_2.png",
+        "fx/sea_orb_ward/frame_3.png",
+        "fx/sea_orb_ward/frame_4.png",
+        "fx/sea_orb_ward/frame_5.png"
+      ]
+    },
+    "charm_swirl": {
+      "kind": "burst",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/charm_swirl/frame_0.png",
+        "fx/charm_swirl/frame_1.png",
+        "fx/charm_swirl/frame_2.png",
+        "fx/charm_swirl/frame_3.png",
+        "fx/charm_swirl/frame_4.png",
+        "fx/charm_swirl/frame_5.png"
+      ]
+    },
+    "corrupt_blight": {
+      "kind": "aoe",
+      "anchor": "center",
+      "frameWidth": 128,
+      "frameHeight": 128,
+      "frames": [
+        "fx/corrupt_blight/frame_0.png",
+        "fx/corrupt_blight/frame_1.png",
+        "fx/corrupt_blight/frame_2.png",
+        "fx/corrupt_blight/frame_3.png",
+        "fx/corrupt_blight/frame_4.png",
+        "fx/corrupt_blight/frame_5.png"
+      ]
+    }
   }
 }

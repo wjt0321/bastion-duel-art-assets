@@ -3,9 +3,9 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Format](https://img.shields.io/badge/Format-PNG_RGBA-blue)
 ![Engine](https://img.shields.io/badge/Engine-Godot_%7C_Unity_%7C_Web-green)
-![Scale](https://img.shields.io/badge/Manifest_Keys-153_units_%7C_159_buildings-orange)
+![Scale](https://img.shields.io/badge/Manifest_Keys-153_units_%7C_159_buildings_%7C_61_VFX-orange)
 
-一套完整、开箱即用的 **2D 俯视角奇幻策略 / 塔防 / MOBA 兵线游戏美术资源**：包含 **140 套兵种逐帧像素动画**、**159 座建筑**、**10 张十族专属主堡**、**功能徽章与 UI 图标**、**苔绿草甸场景**，以及配套的 **1024×1024 高清立绘与主堡原稿**。
+一套完整、开箱即用的 **2D 俯视角奇幻策略 / 塔防 / MOBA 兵线游戏美术资源**：包含 **140 套兵种逐帧像素动画**、**159 座建筑**、**10 张十族专属主堡**、**61 组 / 370 帧法术特效与弹道像素动画**、**功能徽章与 UI 图标**、**苔绿草甸场景**，以及配套的 **1024×1024 高清立绘与主堡原稿**。
 
 > 提示：上方展示图使用固定版本 CDN 加速地址加载；若你的网络访问图片较慢，也可直接在本仓库 `previews/` 目录或 [Releases](https://github.com/wjt0321/bastion-duel-art-assets/releases/tag/v1.0.0) 页面查看原图。
 
@@ -17,7 +17,7 @@
 
 ## 🎨 在线素材画廊
 
-不想逐个文件夹点开看图？直接打开 **[`GALLERY.md` 全素材在线画廊](https://github.com/wjt0321/bastion-duel-art-assets/blob/main/GALLERY.md)**：用 **12 张预先拼排好的高清画册海报**展示十族主堡、全部 140 套兵种立绘与步态序列、159 座建筑和全部图标，海报源文件位于 `gallery-sheets/`（也可直接本地打开查看）。
+不想逐个文件夹点开看图？直接打开 **[`GALLERY.md` 全素材在线画廊](https://github.com/wjt0321/bastion-duel-art-assets/blob/main/GALLERY.md)**：用 **14 张预先拼排好的高清画册海报**展示十族主堡、全部 140 套兵种立绘与步态序列、159 座建筑、全部图标以及 **61 组 / 370 帧法术与弹道特效**，海报源文件位于 `gallery-sheets/`（也可直接本地打开查看）。
 
 ---
 
@@ -66,6 +66,12 @@
 
 ![建筑与徽章图标](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.0.0/previews/buildings_icons_showcase.png)
 
+### 6. 法术特效与弹道像素帧（61 组 / 370 帧）
+
+涵盖**箭、实体弹、魔法球**三类轮廓隔离的飞行弹道、近战刀光、发射闪光、4 类命中爆炸、持续结界/光环、核爆冲击云及 **37 种独立法术专属多帧特效**（6 帧常规法术 + 8 帧大招，纯透明 RGBA 中心锚点）：
+
+![法术特效与弹道像素帧精选](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.3.0/previews/fx_showcase.png)
+
 ---
 
 ## 📁 目录结构与资产规模
@@ -86,6 +92,7 @@ bastion-duel-art-assets/
 │   ├── castles/               # 10 张十族专属主堡（256×256 RGBA）
 │   ├── icons/                 # 28 枚功能建筑徽章（64×64 RGBA）
 │   ├── ui_icons/              # 31 枚菜单、十族种族与选项 UI 图标
+│   ├── fx/                    # 61 组法术特效与弹道像素动画，共 370 张透明 RGBA 帧 PNG
 │   └── backgrounds/           # lane_meadow.png 苔绿草地与土路战场背景（1920×1080）
 ├── sprite-sheets/             # 140 张预切 4 列精灵表 + layout.json 行序配置
 │   ├── layout.json
@@ -116,6 +123,7 @@ bastion-duel-art-assets/
 | 十族专属主堡 | **10** 张 | `256×256` RGBA | `frames/castles/` |
 | 功能建筑徽章 | **28** 枚 | `64×64` RGBA | `frames/icons/` |
 | UI 图标 | **31** 枚 | 透明底像素图标 | `frames/ui_icons/` |
+| 法术特效与弹道 | **61** 组（**370** 张逐帧 PNG） | `64²`/`96²`/`128²`/`128×64`/`160×96` RGBA 中心锚点 | `frames/fx/<key>/` |
 | 兵种高清立绘 | **140** 张（114 张 `1024²` + 26 张原生 `512²`） | RGB 白底（无透明通道） | `hd/portraits/<dir>.png` |
 | 专属主堡高清原稿 | **8** 张 `1024×1024` | RGB 白底（另 2 张基线成品见说明） | `hd/castles/` |
 
@@ -185,6 +193,7 @@ top  = round(footY - S * anchorRatio)
 | `buildings` | object | `建筑键 → 建筑条目` 字典（共 159 键） |
 | `castles` | object | `阵营英文键 → { nameZh, image }`（共 10 键：`human, nightelf, elf, mech, orc, north, naga, chaos, undead, fallen`） |
 | `uiIcons` | object | `图标键 → 图标相对路径` 字典（共 31 键） |
+| `fx` | object | `特效键 → { kind, anchor, frameWidth, frameHeight, frames }` 字典（共 61 键 / 370 帧） |
 
 **兵种条目示例**（真实 `hfoo` 数据，`castFrames` 仅在该兵种有施法帧时存在）：
 
