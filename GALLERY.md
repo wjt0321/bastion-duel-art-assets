@@ -1,7 +1,7 @@
-# 素材画册总览（14 张海报看完全部素材）
+# 素材画册总览（16 张海报看完全部素材）
 
-> 本页把仓库内全部素材**预先拼排成 14 张高清海报**（仅 14 个图片请求，轻量不卡顿），一页往下翻即可浏览：
-> **10 张十族主堡、140 套兵种高清立绘、140 套兵种步态像素帧、159 座建筑、28 枚功能徽章、49 枚 UI/属性/商店图标与 61 组（370 帧）法术弹道像素特效**。
+> 本页把仓库内全部素材**预先拼排成 16 张高清海报**（轻量不卡顿），一页往下翻即可浏览：
+> **10 张十族主堡、140 套兵种高清立绘、140 套兵种步态像素帧、153 兵种 8 状态动作帧精选（1,103 组 / 5,267 帧）、159 座建筑、28 枚功能徽章、71 枚 UI/属性/商店/状态微图标、4 套原创战场背景与 61 组（370 帧）法术弹道像素特效**。
 >
 > 海报源文件也存放在仓库 `gallery-sheets/` 目录中。若需要逐张透明的原始游戏素材 PNG，请查看 `frames/`、`hd/` 目录或 `git clone` 本仓库（全仓文件已通过 Git 哈希完整性校验）。
 
@@ -73,11 +73,11 @@
 
 ![建筑贴图总览 · 第 2 页（第 81–159 座）](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.2.0/gallery-sheets/sheet_11_buildings.jpg)
 
-## 功能徽章（28 枚）与 UI / 属性 / 商店图标（49 枚）总览
+## 功能徽章（28 枚）与 UI / 属性 / 商店 / 状态微图标（71 枚）总览
 
 对应 `frames/icons/` 与 `frames/ui_icons/`
 
-![功能徽章（28 枚）与 UI / 属性 / 商店图标（49 枚）总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.4.0/gallery-sheets/sheet_12_icons.jpg)
+![功能徽章（28 枚）与 UI / 属性 / 商店 / 状态微图标（71 枚）总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/gallery-sheets/sheet_12_icons.jpg)
 
 
 ## 弹道、刀光、命中与持续法阵像素帧总览（A 组 24 组 / 132 帧）
@@ -91,3 +91,15 @@
 对应 `frames/fx/` 全部 37 种独立法术（含 8 个 8 帧大招与 29 个 6 帧法术）
 
 ![37 种独立法术像素帧总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.3.0/gallery-sheets/sheet_14_fx_spells.jpg)
+
+## 四套原创战场背景总览（1920×1080 + 3×3840×1080）
+
+对应 `frames/backgrounds/`（苔绿草甸、天门雪峡、熔冠铸城、潮汐王庭）
+
+![四套原创战场背景总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/gallery-sheets/sheet_15_backgrounds.jpg)
+
+## 全量 153 兵种 8 状态高清动作帧精选总览（1,103 组 / 5,267 帧）
+
+对应 `frames/units/<uid>/actions/`（及 `action/`），覆盖登场、行走、奔跑、起手、打击、收手、受击、死亡与空军坠毁
+
+![全量 153 兵种 8 状态高清动作帧精选总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/gallery-sheets/sheet_16_action_8state.jpg)

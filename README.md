@@ -3,9 +3,9 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Format](https://img.shields.io/badge/Format-PNG_RGBA-blue)
 ![Engine](https://img.shields.io/badge/Engine-Godot_%7C_Unity_%7C_Web-green)
-![Scale](https://img.shields.io/badge/Manifest_Keys-153_units_%7C_159_buildings_%7C_61_VFX-orange)
+![Scale](https://img.shields.io/badge/Manifest_Keys-153_units_%7C_159_buildings_%7C_61_VFX_%7C_1103_action_clips-orange)
 
-一套完整、开箱即用的 **2D 俯视角奇幻策略 / 塔防 / MOBA 兵线游戏美术资源**：包含 **140 套兵种逐帧像素动画**、**159 座建筑**、**10 张十族专属主堡**、**61 组 / 370 帧法术特效与弹道像素动画**、**功能徽章与 UI 图标**、**苔绿草甸场景**，以及配套的 **1024×1024 高清立绘与主堡原稿**。
+一套完整、开箱即用的 **2D 俯视角奇幻策略 / 塔防 / MOBA 兵线游戏美术资源**：包含 **153 兵种基础逐帧动画 + 全量 8 状态高清扩展动作帧（1,103 组动作 / 5,267 帧）**、**159 座建筑**、**10 张十族专属主堡**、**61 组 / 370 帧法术特效与弹道像素动画**、**28 枚功能徽章与 71 枚 UI/属性/商店/状态微图标**、**4 套原创战场背景（含 3 张 3840×1080 超宽单幅）**，以及配套的 **1024×1024 高清立绘与主堡原稿**。
 
 > 提示：上方展示图使用固定版本 CDN 加速地址加载；若你的网络访问图片较慢，也可直接在本仓库 `previews/` 目录或 [Releases](https://github.com/wjt0321/bastion-duel-art-assets/releases/tag/v1.0.0) 页面查看原图。
 
@@ -17,13 +17,13 @@
 
 ## 🎨 在线素材画廊
 
-不想逐个文件夹点开看图？直接打开 **[`GALLERY.md` 全素材在线画廊](https://github.com/wjt0321/bastion-duel-art-assets/blob/main/GALLERY.md)**：用 **14 张预先拼排好的高清画册海报**展示十族主堡、全部 140 套兵种立绘与步态序列、159 座建筑、全部图标以及 **61 组 / 370 帧法术与弹道特效**，海报源文件位于 `gallery-sheets/`（也可直接本地打开查看）。
+不想逐个文件夹点开看图？直接打开 **[`GALLERY.md` 全素材在线画廊](https://github.com/wjt0321/bastion-duel-art-assets/blob/main/GALLERY.md)**：用 **16 张预先拼排好的高清画册海报**展示十族主堡、全部 140 套兵种立绘与步态序列、**全量 153 兵种 8 状态动作帧精选**、159 座建筑、全部 99 枚徽章与微图标、**4 套战场背景**以及 **61 组 / 370 帧法术与弹道特效**，海报源文件位于 `gallery-sheets/`（也可直接本地打开查看）。
 
 ---
 
 ## ✨ 素材亮点
 
-- **全量逐帧像素动画**：兵种包含 `walk`（行走 4 帧）与 `attack`（攻击 4 帧）基础动作；大量兵种额外附带 `cast`（施法 4 帧，36 个 manifest 键挂载）与 `death`（死亡倒地 4 帧，107 个 manifest 键挂载）。
+- **全量基础 4 帧 + 153 兵种 8 状态扩展动作帧**：每兵种既保留 `walk`/`attack`（及可选 `cast`/`death`）经典 4 帧，又在 `manifest.json` 的 `actionSet.clips` 完整附带 **S1–S8 多段高清序列帧（1,103 组动作 / 5,267 帧，涵盖 `spawn` 登场、`move` 走路、`run` 奔跑、`attackWindup` 起手、`attackStrike` 打击、`attackRecover` 收手、`hit` 受击、`death` 死亡与空军 `crash` 坠毁）**，单兵种全槽位共享 128 色无抖动调色板。
 - **十族完整阵营风格**：人類、夜精靈、精靈、機械、獸人、北方、納迦、混亂、不死、墮落——十族各有专属主堡建筑与独立兵种立绘，阵营辨识度拉满。
 - **双重交付形态**：
   - `frames/`：**已去底、已对齐脚底锚点的透明 PNG 逐帧序列**（RGBA），拿来即可逐帧播放；
@@ -72,6 +72,14 @@
 
 ![法术特效与弹道像素帧精选](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.3.0/previews/fx_showcase.png)
 
+### 7. 全量 153 兵种 8 状态动作帧（1,103 组 / 5,267 帧）与四套战场背景
+
+每个兵种均配备由 `manifest.json` → `units.<id>.actionSet.clips` 索引的多段高清序列帧（`96×96` 透明底 RGBA、共享 128 色无抖动调色板），覆盖登场、走路、高速奔跑、攻击起手/打击/收手、受击硬直、倒地死亡与空军坠毁：
+
+![全量 153 兵种 8 状态动作帧精选](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/previews/action_8state_showcase.png)
+
+![四套原创战场背景总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/gallery-sheets/sheet_15_backgrounds.jpg)
+
 ---
 
 ## 📁 目录结构与资产规模
@@ -82,18 +90,19 @@ bastion-duel-art-assets/
 ├── LICENSE                    # Creative Commons Attribution 4.0 (CC BY 4.0)
 ├── frames/                    # 逐帧透明像素素材 + 全局索引（游戏内同款成品）
 │   ├── manifest.json          # 全局资产索引 JSON（兵种/建筑/主堡/UI 图标路径与元数据）
-│   ├── units/                 # 140 个物理兵种目录，共 1644 张 96×96 透明 PNG 帧
+│   ├── units/                 # 基础 140 套 4 帧目录（1,644 张）+ 全量 153 兵种 8 状态扩展帧（action/ & actions/ 共 5,267 张）
 │   │   └── <unitDir>/
-│   │       ├── walk_0.png ~ walk_3.png       # 行走 4 帧（所有目录必备）
-│   │       ├── attack_0.png ~ attack_3.png   # 攻击 4 帧（所有目录必备）
-│   │       ├── cast_0.png ~ cast_3.png       # 施法 4 帧（35 个物理目录具备）
-│   │       └── death_0.png ~ death_3.png     # 死亡 4 帧（96 个物理目录具备）
+│   │       ├── walk_0.png ~ walk_3.png       # 行走 4 帧（基础目录必备）
+│   │       ├── attack_0.png ~ attack_3.png   # 攻击 4 帧（基础目录必备）
+│   │       ├── cast_0.png ~ cast_3.png       # 施法 4 帧（35 个基础目录具备）
+│   │       ├── death_0.png ~ death_3.png     # 死亡 4 帧（96 个基础目录具备）
+│   │       └── actions/ (及部分 action/)     # 8 状态高清多帧（spawn/move/run/attackWindup/attackStrike/attackRecover/hit/death/crash）
 │   ├── buildings/             # 159 张建筑贴图（128×128 RGBA）
 │   ├── castles/               # 10 张十族专属主堡（256×256 RGBA）
 │   ├── icons/                 # 28 枚功能建筑徽章（64×64 RGBA）
-│   ├── ui_icons/              # 49 枚菜单、十族种族、属性微图标与道具商店图标
+│   ├── ui_icons/              # 71 枚菜单、十族种族、属性、道具商店与 22 枚状态芯片微图标
 │   ├── fx/                    # 61 组法术特效与弹道像素动画，共 370 张透明 RGBA 帧 PNG
-│   └── backgrounds/           # lane_meadow.png 苔绿草地与土路战场背景（1920×1080）
+│   └── backgrounds/           # 4 套原创战场背景（1920×1080 草甸 + 3 张 3840×1080 雪峡/熔城/潮汐）
 ├── sprite-sheets/             # 140 张预切 4 列精灵表 + layout.json 行序配置
 │   ├── layout.json
 │   └── <unitDir>.png
@@ -114,7 +123,8 @@ bastion-duel-art-assets/
 | 类别 | 数量 | 尺寸规格 | 所在目录 |
 | --- | --- | --- | --- |
 | 兵种 manifest 键 | **153** 个键（对应 **140** 个物理目录） | — | `frames/manifest.json` → `units` |
-| 兵种逐帧 PNG | **1644** 张 | `96×96` RGBA 透明 | `frames/units/<dir>/` |
+| 兵种基础逐帧 PNG | **1,644** 张 | `96×96` RGBA 透明 | `frames/units/<dir>/` |
+| **兵种 8 状态扩展动作帧 (`actionSet`)** | **153 兵种 · 1,103 组（5,267 张 PNG）** | `96×96` RGBA 透明（共享 128 色） | `frames/units/<uid>/actions/`（及 `action/`） |
 | 兵种 `walk` 帧 | **140 / 140** 目录（100%） | 每套 4 帧 | `walk_0.png` ~ `walk_3.png` |
 | 兵种 `attack` 帧 | **140 / 140** 目录（100%） | 每套 4 帧 | `attack_0.png` ~ `attack_3.png` |
 | 兵种 `cast` 帧 | **36** 个 manifest 键（**35** 个物理目录） | 每套 4 帧 | `cast_0.png` ~ `cast_3.png` |
@@ -123,7 +133,8 @@ bastion-duel-art-assets/
 | 建筑贴图 | **159** 张 | `128×128` RGBA | `frames/buildings/` |
 | 十族专属主堡 | **10** 张 | `256×256` RGBA | `frames/castles/` |
 | 功能建筑徽章 | **28** 枚 | `64×64` RGBA | `frames/icons/` |
-| UI / 属性 / 商店图标 | **49** 枚 | 透明底像素图标（含 18 枚属性与道具图标） | `frames/ui_icons/` |
+| UI / 属性 / 商店 / 状态微图标 | **71** 枚 | 透明底像素图标（含 18 枚属性/道具与 22 枚 `status_*` 状态芯片） | `frames/ui_icons/` |
+| 战场背景 | **4** 套 | 1 张 `1920×1080` + 3 张 `3840×1080` PNG | `frames/backgrounds/` |
 | 法术特效与弹道 | **61** 组（**370** 张逐帧 PNG） | `64²`/`96²`/`128²`/`128×64`/`160×96` RGBA 中心锚点 | `frames/fx/<key>/` |
 | 兵种高清立绘 | **140** 张（114 张 `1024²` + 26 张原生 `512²`） | RGB 白底（无透明通道） | `hd/portraits/<dir>.png` |
 | 专属主堡高清原稿 | **8** 张 `1024×1024` | RGB 白底（另 2 张基线成品见说明） | `hd/castles/` |
@@ -193,7 +204,8 @@ top  = round(footY - S * anchorRatio)
 | `units` | object | `兵种键 → 兵种条目` 字典（共 153 键） |
 | `buildings` | object | `建筑键 → 建筑条目` 字典（共 159 键） |
 | `castles` | object | `阵营英文键 → { nameZh, image }`（共 10 键：`human, nightelf, elf, mech, orc, north, naga, chaos, undead, fallen`） |
-| `uiIcons` | object | `图标键 → 图标相对路径` 字典（共 49 键） |
+| `uiIcons` | object | `图标键 → 图标相对路径` 字典（共 71 键，含 22 枚 `status_*` 状态微图标） |
+| `backgrounds` | object | `背景键 → 背景相对路径` 字典（共 4 键：`meadow, snowgorge, forgeworks, tidalcourt`） |
 | `fx` | object | `特效键 → { kind, anchor, frameWidth, frameHeight, frames }` 字典（共 61 键 / 370 帧） |
 
 **兵种条目示例**（真实 `hfoo` 数据，`castFrames` 仅在该兵种有施法帧时存在）：
@@ -230,7 +242,8 @@ top  = round(footY - S * anchorRatio)
 | `frames` | 行走帧路径数组（4 张） |
 | `attackFrames` | 攻击帧路径数组（4 张） |
 | `castFrames` | **可选**，施法帧路径数组（4 张）；不存在该字段表示未挂载施法帧 |
-| `deathFrames` | **可选**，死亡帧路径数组（4 张）；不存在该字段表示该兵种按类型豁免死亡倒地动画 |
+| `deathFrames` | **可选**，基础死亡帧路径数组（4 张） |
+| `actionSet` | **全 153 兵种完备**，包含 `template`、`disableBodySquash`、`separateRotor` 与 `clips` 字典（每 clip 含 `frames`、`weights`、`loop`、`contactIndex`、`recoverIndex` 及可选枪口锚点 `muzzle`） |
 
 ### 共享目录对照表
 
