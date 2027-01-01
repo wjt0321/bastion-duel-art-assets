@@ -1,7 +1,7 @@
 # 素材画册总览（16 张海报看完全部素材）
 
 > 本页把仓库内全部素材**预先拼排成 16 张高清海报**（轻量不卡顿），一页往下翻即可浏览：
-> **10 张十族主堡、140 套兵种高清立绘、140 套兵种步态像素帧、153 兵种 8 状态动作帧精选（1,103 组 / 5,267 帧）、159 座建筑、28 枚功能徽章、71 枚 UI/属性/商店/状态微图标、4 套原创战场背景与 61 组（370 帧）法术弹道像素特效**。
+> **10 张十族主堡、140 套兵种高清立绘、140 套兵种步态像素帧、153 兵种 8 状态动作帧精选（1,104 组 / 4,718 帧）、159 座建筑、28 枚功能徽章、71 枚 UI/属性/商店/状态微图标、4 套原创战场背景与 61 组（370 帧）法术弹道像素特效**。
 >
 > 海报源文件也存放在仓库 `gallery-sheets/` 目录中。若需要逐张透明的原始游戏素材 PNG，请查看 `frames/`、`hd/` 目录或 `git clone` 本仓库（全仓文件已通过 Git 哈希完整性校验）。
 
@@ -98,8 +98,8 @@
 
 ![四套原创战场背景总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/gallery-sheets/sheet_15_backgrounds.jpg)
 
-## 全量 153 兵种 8 状态高清动作帧精选总览（1,103 组 / 5,267 帧）
+## 全量 153 兵种 8 状态高清动作帧精选总览（1,104 组 / 4,718 帧）
 
 对应 `frames/units/<uid>/actions/`（及 `action/`），覆盖登场、行走、奔跑、起手、打击、收手、受击、死亡与空军坠毁
 
-![全量 153 兵种 8 状态高清动作帧精选总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/gallery-sheets/sheet_16_action_8state.jpg)
+![全量 153 兵种 8 状态高清动作帧精选总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.6.0/gallery-sheets/sheet_16_action_8state.jpg)

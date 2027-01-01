@@ -3,9 +3,9 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Format](https://img.shields.io/badge/Format-PNG_RGBA-blue)
 ![Engine](https://img.shields.io/badge/Engine-Godot_%7C_Unity_%7C_Web-green)
-![Scale](https://img.shields.io/badge/Manifest_Keys-153_units_%7C_159_buildings_%7C_61_VFX_%7C_1103_action_clips-orange)
+![Scale](https://img.shields.io/badge/Manifest_Keys-153_units_%7C_159_buildings_%7C_61_VFX_%7C_1104_action_clips-orange)
 
-一套完整、开箱即用的 **2D 俯视角奇幻策略 / 塔防 / MOBA 兵线游戏美术资源**：包含 **153 兵种基础逐帧动画 + 全量 8 状态高清扩展动作帧（1,103 组动作 / 5,267 帧）**、**159 座建筑**、**10 张十族专属主堡**、**61 组 / 370 帧法术特效与弹道像素动画**、**28 枚功能徽章与 71 枚 UI/属性/商店/状态微图标**、**4 套原创战场背景（含 3 张 3840×1080 超宽单幅）**，以及配套的 **1024×1024 高清立绘与主堡原稿**。
+一套完整、开箱即用的 **2D 俯视角奇幻策略 / 塔防 / MOBA 兵线游戏美术资源**：包含 **153 兵种基础逐帧动画 + 全量 8 状态高清扩展动作帧（1,104 组动作 / 4,718 帧）**、**159 座建筑**、**10 张十族专属主堡**、**61 组 / 370 帧法术特效与弹道像素动画**、**28 枚功能徽章与 71 枚 UI/属性/商店/状态微图标**、**4 套原创战场背景（含 3 张 3840×1080 超宽单幅）**，以及配套的 **1024×1024 高清立绘与主堡原稿**。
 
 > 提示：上方展示图使用固定版本 CDN 加速地址加载；若你的网络访问图片较慢，也可直接在本仓库 `previews/` 目录或 [Releases](https://github.com/wjt0321/bastion-duel-art-assets/releases/tag/v1.0.0) 页面查看原图。
 
@@ -23,7 +23,7 @@
 
 ## ✨ 素材亮点
 
-- **全量基础 4 帧 + 153 兵种 8 状态扩展动作帧**：每兵种既保留 `walk`/`attack`（及可选 `cast`/`death`）经典 4 帧，又在 `manifest.json` 的 `actionSet.clips` 完整附带 **S1–S8 多段高清序列帧（1,103 组动作 / 5,267 帧，涵盖 `spawn` 登场、`move` 走路、`run` 奔跑、`attackWindup` 起手、`attackStrike` 打击、`attackRecover` 收手、`hit` 受击、`death` 死亡与空军 `crash` 坠毁）**，单兵种全槽位共享 128 色无抖动调色板。
+- **全量基础 4 帧 + 153 兵种 8 状态扩展动作帧**：每兵种既保留 `walk`/`attack`（及可选 `cast`/`death`）经典 4 帧，又在 `manifest.json` 的 `actionSet.clips` 完整附带 **S1–S8 多段高清序列帧（1,104 组动作 / 4,718 帧，涵盖 `spawn` 登场、`move` 走路、`run` 奔跑、`attackWindup` 起手、`attackStrike` 打击、`attackRecover` 收手、`hit` 受击、`death` 死亡与空军 `crash` 坠毁）**，单兵种全槽位共享 128 色无抖动调色板。
 - **十族完整阵营风格**：人類、夜精靈、精靈、機械、獸人、北方、納迦、混亂、不死、墮落——十族各有专属主堡建筑与独立兵种立绘，阵营辨识度拉满。
 - **双重交付形态**：
   - `frames/`：**已去底、已对齐脚底锚点的透明 PNG 逐帧序列**（RGBA），拿来即可逐帧播放；
@@ -72,11 +72,11 @@
 
 ![法术特效与弹道像素帧精选](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.3.0/previews/fx_showcase.png)
 
-### 7. 全量 153 兵种 8 状态动作帧（1,103 组 / 5,267 帧）与四套战场背景
+### 7. 全量 153 兵种 8 状态动作帧（1,104 组 / 4,718 帧）与四套战场背景
 
 每个兵种均配备由 `manifest.json` → `units.<id>.actionSet.clips` 索引的多段高清序列帧（`96×96` 透明底 RGBA、共享 128 色无抖动调色板），覆盖登场、走路、高速奔跑、攻击起手/打击/收手、受击硬直、倒地死亡与空军坠毁：
 
-![全量 153 兵种 8 状态动作帧精选](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/previews/action_8state_showcase.png)
+![全量 153 兵种 8 状态动作帧精选](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.6.0/previews/action_8state_showcase.png)
 
 ![四套原创战场背景总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/gallery-sheets/sheet_15_backgrounds.jpg)
 
@@ -90,7 +90,7 @@ bastion-duel-art-assets/
 ├── LICENSE                    # Creative Commons Attribution 4.0 (CC BY 4.0)
 ├── frames/                    # 逐帧透明像素素材 + 全局索引（游戏内同款成品）
 │   ├── manifest.json          # 全局资产索引 JSON（兵种/建筑/主堡/UI 图标路径与元数据）
-│   ├── units/                 # 基础 140 套 4 帧目录（1,644 张）+ 全量 153 兵种 8 状态扩展帧（action/ & actions/ 共 5,267 张）
+│   ├── units/                 # 基础 140 套 4 帧目录（1,644 张）+ 全量 153 兵种 8 状态扩展帧（action/ & actions/ 共 4,718 张）
 │   │   └── <unitDir>/
 │   │       ├── walk_0.png ~ walk_3.png       # 行走 4 帧（基础目录必备）
 │   │       ├── attack_0.png ~ attack_3.png   # 攻击 4 帧（基础目录必备）
@@ -124,7 +124,7 @@ bastion-duel-art-assets/
 | --- | --- | --- | --- |
 | 兵种 manifest 键 | **153** 个键（对应 **140** 个物理目录） | — | `frames/manifest.json` → `units` |
 | 兵种基础逐帧 PNG | **1,644** 张 | `96×96` RGBA 透明 | `frames/units/<dir>/` |
-| **兵种 8 状态扩展动作帧 (`actionSet`)** | **153 兵种 · 1,103 组（5,267 张 PNG）** | `96×96` RGBA 透明（共享 128 色） | `frames/units/<uid>/actions/`（及 `action/`） |
+| **兵种 8 状态扩展动作帧 (`actionSet`)** | **153 兵种 · 1,104 组（4,718 张 PNG）** | `96×96` RGBA 透明（共享 128 色） | `frames/units/<uid>/actions/`（及 `action/`） |
 | 兵种 `walk` 帧 | **140 / 140** 目录（100%） | 每套 4 帧 | `walk_0.png` ~ `walk_3.png` |
 | 兵种 `attack` 帧 | **140 / 140** 目录（100%） | 每套 4 帧 | `attack_0.png` ~ `attack_3.png` |
 | 兵种 `cast` 帧 | **36** 个 manifest 键（**35** 个物理目录） | 每套 4 帧 | `cast_0.png` ~ `cast_3.png` |
