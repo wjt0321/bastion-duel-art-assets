@@ -23,11 +23,13 @@
 
 ## ✨ 素材亮点
 
+> **v1.7.1 更新**：精修 43 张特殊生物头部取景立绘（126 胸像 + 14 宽体整体）与 `index.json`；修正 201 张兵种帧（爬行赶路朝向/错帧与底边露白清理），并同步刷新受影响的 49 张 `sprite-sheets/` 精灵表；`status_sheep.png` 升级为 128×128 绵羊立绘图标。其余未变画册与预览图仍沿用既有 tag 的 CDN 链接。
+
 - **全量基础 4 帧 + 153 兵种 8 状态扩展动作帧**：每兵种既保留 `walk`/`attack`（及可选 `cast`/`death`）经典 4 帧，又在 `manifest.json` 的 `actionSet.clips` 完整附带 **S1–S8 多段高清序列帧（1,104 组动作 / 4,718 帧，涵盖 `spawn` 登场、`move` 走路、`run` 奔跑、`attackWindup` 起手、`attackStrike` 打击、`attackRecover` 收手、`hit` 受击、`death` 死亡与空军 `crash` 坠毁）**，单兵种全槽位共享 128 色无抖动调色板。
 - **十族完整阵营风格**：人類、夜精靈、精靈、機械、獸人、北方、納迦、混亂、不死、墮落——十族各有专属主堡建筑与独立兵种立绘，阵营辨识度拉满。
 - **双重交付形态**：
   - `frames/`：**已去底、已对齐脚底锚点的透明 PNG 逐帧序列**（RGBA），拿来即可逐帧播放；
-  - `frames/portraits/`：**游戏内统一取景立绘**（140 兵种，每兵种 `_head` 128×128 胸像 + `_full` 256×256 全身，附 `index.json` 取景参数与 `LICENSE.md`），可直接当卡面立绘用；
+  - `frames/portraits/`：**游戏内统一取景立绘**（140 兵种，每兵种 `_head` 128×128 取景立绘——**126 胸像 + 14 宽体整体**，其中 **43 张特殊生物单独核定头部方框**保证头部/主体特征入画——加 `_full` 256×256 全身，附 `index.json` 取景参数（含 `headSource`/`headFrame`）与 `LICENSE.md`），可直接当卡面立绘用；游戏客户端另为 13 个召唤/变体 ID 配置 13 条立绘别名复用 5 张已有立绘，不改变本目录 280 张 PNG 文件数；
   - `sprite-sheets/`：为每个兵种物理目录预切一张 **4 列网格精灵表**（PNG），并附 `layout.json` 行映射，方便 Atlas 切图导入；
   - `hd/`：未经像素化压缩的 **1024×1024 高清原稿立绘与专属主堡原稿**，适合做卡面立绘、宣传海报、Live2D 底图或自行重新像素化。
 - **跨引擎零绑定**：不含特定引擎私有格式，纯 PNG + 标准 JSON（UTF-8），Godot、Unity、Unreal、Cocos、Web Canvas 均可直接读取。
@@ -77,7 +79,7 @@
 
 每个兵种均配备由 `manifest.json` → `units.<id>.actionSet.clips` 索引的多段高清序列帧（`96×96` 透明底 RGBA、共享 128 色无抖动调色板），覆盖登场、走路、高速奔跑、攻击起手/打击/收手、受击硬直、倒地死亡与空军坠毁：
 
-![全量 153 兵种 8 状态动作帧精选](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.6.0/previews/action_8state_showcase.png)
+![全量 153 兵种 8 状态动作帧精选](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.7.1/previews/action_8state_showcase.png)
 
 ![四套原创战场背景总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.5.0/gallery-sheets/sheet_15_backgrounds.jpg)
 
@@ -101,7 +103,7 @@ bastion-duel-art-assets/
 │   ├── buildings/             # 159 张建筑贴图（128×128 RGBA）
 │   ├── castles/               # 10 张十族专属主堡（256×256 RGBA）
 │   ├── icons/                 # 28 枚功能建筑徽章（64×64 RGBA）
-│   ├── ui_icons/              # 71 枚菜单、十族种族、属性、道具商店与 22 枚状态芯片微图标
+│   ├── ui_icons/              # 71 枚菜单、十族种族、属性、道具商店与状态芯片图标（22 枚 status_*：21 枚 32×32 + 1 枚 128×128 绵羊）
 │   ├── fx/                    # 61 组法术特效与弹道像素动画，共 370 张透明 RGBA 帧 PNG
 │   └── backgrounds/           # 4 套原创战场背景（1920×1080 草甸 + 3 张 3840×1080 雪峡/熔城/潮汐）
 ├── sprite-sheets/             # 140 张预切 4 列精灵表 + layout.json 行序配置
@@ -134,7 +136,7 @@ bastion-duel-art-assets/
 | 建筑贴图 | **159** 张 | `128×128` RGBA | `frames/buildings/` |
 | 十族专属主堡 | **10** 张 | `256×256` RGBA | `frames/castles/` |
 | 功能建筑徽章 | **28** 枚 | `64×64` RGBA | `frames/icons/` |
-| UI / 属性 / 商店 / 状态微图标 | **71** 枚 | 透明底像素图标（含 18 枚属性/道具与 22 枚 `status_*` 状态芯片） | `frames/ui_icons/` |
+| UI / 属性 / 商店 / 状态微图标 | **71** 枚 | 透明底像素图标（含 18 枚属性/道具与 22 枚 `status_*`：21 枚 32×32 状态微图标 + 1 枚 128×128 `status_sheep.png` 绵羊图标） | `frames/ui_icons/` |
 | 战场背景 | **4** 套 | 1 张 `1920×1080` + 3 张 `3840×1080` PNG | `frames/backgrounds/` |
 | 法术特效与弹道 | **61** 组（**370** 张逐帧 PNG） | `64²`/`96²`/`128²`/`128×64`/`160×96` RGBA 中心锚点 | `frames/fx/<key>/` |
 | 兵种高清立绘 | **140** 张（114 张 `1024²` + 26 张原生 `512²`） | RGB 白底（无透明通道） | `hd/portraits/<dir>.png` |
@@ -205,7 +207,7 @@ top  = round(footY - S * anchorRatio)
 | `units` | object | `兵种键 → 兵种条目` 字典（共 153 键） |
 | `buildings` | object | `建筑键 → 建筑条目` 字典（共 159 键） |
 | `castles` | object | `阵营英文键 → { nameZh, image }`（共 10 键：`human, nightelf, elf, mech, orc, north, naga, chaos, undead, fallen`） |
-| `uiIcons` | object | `图标键 → 图标相对路径` 字典（共 71 键，含 22 枚 `status_*` 状态微图标） |
+| `uiIcons` | object | `图标键 → 图标相对路径` 字典（共 71 键，含 22 枚 `status_*`：21 枚 32×32 状态微图标 + 1 枚 128×128 绵羊图标） |
 | `backgrounds` | object | `背景键 → 背景相对路径` 字典（共 4 键：`meadow, snowgorge, forgeworks, tidalcourt`） |
 | `fx` | object | `特效键 → { kind, anchor, frameWidth, frameHeight, frames }` 字典（共 61 键 / 370 帧） |
 
