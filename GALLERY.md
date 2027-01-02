@@ -103,3 +103,9 @@
 对应 `frames/units/<uid>/actions/`（及 `action/`），覆盖登场、行走、奔跑、起手、打击、收手、受击、死亡与空军坠毁
 
 ![全量 153 兵种 8 状态高清动作帧精选总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.6.0/gallery-sheets/sheet_16_action_8state.jpg)
+
+## 游戏内统一取景立绘总览（140 兵种：128² 胸像 + 256² 全身）
+
+对应 `frames/portraits/`，每兵种一张统一取景胸像与一张全身图（附 `index.json` 取景参数与 `LICENSE.md`）
+
+![游戏内统一取景立绘总览](https://gcore.jsdelivr.net/gh/wjt0321/bastion-duel-art-assets@v1.7.0/gallery-sheets/sheet_17_portraits_game.jpg)
